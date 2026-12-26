@@ -5,6 +5,7 @@
 **Project Type:** Artificial Neural Network (ANN) Project  
 **Topic:** Student Result Prediction using ANN 
 **Project Link:** https://studentresultprediction-fbwzr9gsczpqlw7rfhr5bu.streamlit.app/
+
 An Artificial Neural Network (TensorFlow/Keras) model that predicts whether a student will **Pass** or **Fail** from three streamlined academic inputs, deployed as an interactive **Streamlit** web application.
 
 ---
